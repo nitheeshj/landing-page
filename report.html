@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Report an Issue</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <h1 class="site-title">
+      <a href="index.html">Civic Bridge</a>
+    </h1>
+
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="issues.html">Issues</a>
+      <a href="report.html">Report</a>
+    </nav>
+  </div>
+</header>
+
+
+
+<main class="report-page">
+
+  <h2>Report a Civic Issue</h2>
+  <p>Please provide accurate information so authorities can take action.</p>
+
+  <div class="form-note">
+    <p>
+      Your report will appear publicly like a card showing the issue,
+      its location, and current status.
+    </p>
+  </div>
+
+  <form class="report-form">
+
+    <fieldset>
+      <legend>Issue Details</legend>
+
+      <label for="title">Issue title (shown publicly)</label>
+      <input type="text" id="title" placeholder="e.g. Large pothole near bus stop" required>
+
+      <label for="category">Issue category</label>
+      <select id="category" required>
+        <option value="">Select a category</option>
+        <option>Pothole</option>
+        <option>Streetlight</option>
+        <option>Garbage</option>
+        <option>Water Leak</option>
+        <option>Other</option>
+      </select>
+
+      <label for="description">Description (visible to everyone)</label>
+      <textarea id="description" rows="4" placeholder="Describe the problem clearly" required></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>Location & Photo</legend>
+
+      <label for="location">Location (displayed on the issue card)</label>
+      <input type="text" id="location" placeholder="Area, street, landmark" required>
+
+      <label for="photo">Upload photo (optional)</label>
+      <input type="file" id="photo" accept="image/*">
+    </fieldset>
+
+    <button type="submit" class="submit-btn">Submit Issue</button>
+
+    <p class="status-note">
+      All new issues are marked as <strong>Open</strong> until reviewed.
+    </p>
+
+
+  </form>
+</main>
+
+
+</body>
+</html>

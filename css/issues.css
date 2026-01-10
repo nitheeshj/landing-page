@@ -1,0 +1,41 @@
+.feed {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.issue-card {
+  background: #fff;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.issue-card img {
+  width: 100%;
+  display: block;
+}
+
+.issue-content {
+  padding: 1rem 1.5rem;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.status.open {
+  color: red;
+}
+
+.status.progress {
+  color: orange;
+}
+
+.status.resolved {
+  color: green;
+}

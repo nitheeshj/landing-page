@@ -1,0 +1,29 @@
+.filters {
+  display: flex;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.filters button {
+  background: var(--bg-light);
+  border: 1px solid var(--border-light);
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.filters button.active {
+  background: var(--primary);
+  color: var(--white);
+  border-color: var(--primary);
+}
+
+.actions span,
+.actions a {
+  cursor: pointer;
+}
+
+.actions span:hover,
+.actions a:hover {
+  text-decoration: underline;
+}

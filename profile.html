@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Profile | Civic Bridge</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+
+<main id="profile"></main>
+
+<script>
+const user = JSON.parse(localStorage.getItem("currentUser"));
+
+if (!user || user.role !== "user") {
+  window.location.href = "login.html";
+}
+
+document.getElementById("profile").innerHTML = `
+  <h2>${user.name}</h2>
+  <p>${user.email}</p>
+
+  <h3>My Issues</h3>
+  <p>(Your reported issues will appear here)</p>
+
+  <button onclick="logout()">Logout</button>
+`;
+
+function logout() {
+  localStorage.removeItem("currentUser");
+  window.location.href = "index.html";
+}
+</script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

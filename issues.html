@@ -2,68 +2,53 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Public Issues</title>
+  <title>Public Issues | Civic Bridge</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/issues.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/issues.css">
 </head>
 <body>
 
-<header class="site-header">
-  <div class="header-inner">
-    <h1 class="site-title">
-      <a href="index.html">Civic Bridge</a>
-    </h1>
-
-    <nav class="site-nav">
-      <a href="index.html">Home</a>
-      <a href="issues.html">Issues</a>
-      <a href="report.html">Report</a>
-    </nav>
-  </div>
-</header>
-
-
-
-  <main class="feed">
-
-    <article class="issue-card">
-      <img src="images/pothole.jpeg" alt="Issue photo">
-
-      <div class="issue-content">
-        <h2>Pothole on Main Road</h2>
-        <p>Large pothole causing traffic issues near bus stop.</p>
-
-        <div class="meta">
-          <span class="category">Pothole</span>
-          <span class="location">📍 Chennai</span>
-          <span class="status open">Open</span>
-        </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <h1 class="site-title"><a href="index.html">Civic Bridge</a></h1>
+        <nav class="site-nav" id="siteNav">
+          <a href="index.html">Home</a>
+          <a href="issues.html" aria-current="page">Issues</a>
+          <a href="report.html">Report</a>
+        </nav>
       </div>
-    </article>
+    </header>
 
+    <main>
 
-    <article class="issue-card">
-      <img src="images/street-light.jpg" alt="Broken streetlight">
+      <section class="page-intro">
+        <h2>Public Issues</h2>
+        <p>Support issues and track progress.</p>
+      </section>
 
-      <div class="issue-content">
-        <h2>Streetlight not working</h2>
-        <p>No light at night near the school junction.</p>
+      <!-- FILTERS -->
+      <section class="filters">
+        <button data-filter="all" class="active">All</button>
+        <button data-filter="open">Open</button>
+        <button data-filter="nearby">Nearby</button>
+        <button data-filter="liked">Most liked</button>
+      </section>
 
-        <div class="meta">
-          <span class="category">Streetlight</span>
-          <span class="location">📍 Coimbatore</span>
-          <span class="status progress">In Progress</span>
-        </div>
-      </div>
-    </article>
+      <!-- FEED -->
+      <section class="feed" id="issuesFeed"></section>
 
-  </main>
+    </main>
 
-  <footer>
-    <p>© 2026 Civic Bridge</p>
-  </footer>
+    <footer>
+      <p>© 2026 Civic Bridge</p>
+    </footer>
 
-</body>
+    <script src="js/feed.js"></script>
+    <script src="js/auth.js"></script>
+
+  </body>
 </html>

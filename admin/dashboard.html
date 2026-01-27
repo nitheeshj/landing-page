@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard | Civic Bridge</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+</head>
+<body>
+
+<main id="admin"></main>
+
+<script>
+const user = JSON.parse(localStorage.getItem("currentUser"));
+
+if (!user || user.role !== "admin") {
+  alert("Access denied");
+  window.location.href = "../login.html";
+}
+
+document.getElementById("admin").innerHTML = `
+  <h2>Admin Dashboard</h2>
+  <p>Welcome, ${user.name}</p>
+
+  <ul>
+    <li>View all issues</li>
+    <li>Change issue status</li>
+    <li>Moderate comments</li>
+  </ul>
+
+  <button onclick="logout()">Logout</button>
+`;
+
+function logout() {
+  localStorage.removeItem("currentUser");
+  window.location.href = "../index.html";
+}
+</script>
+<script src="../js/auth.js"></script>
+
+</body>
+</html>

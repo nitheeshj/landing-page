@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login | Civic Bridge</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+
+<main>
+  <h2>Login</h2>
+
+  <form id="loginForm">
+    <input placeholder="Email" required>
+    <select>
+      <option value="user">User</option>
+      <option value="admin">Admin</option>
+    </select>
+    <button>Login</button>
+  </form>
+</main>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", e => {
+  e.preventDefault();
+
+  const [email, role] = e.target.elements;
+
+  const user = {
+    id: 1,
+    name: role.value === "admin" ? "Admin" : "User",
+    email: email.value,
+    role: role.value
+  };
+
+  localStorage.setItem("currentUser", JSON.stringify(user));
+
+  window.location.href = role.value === "admin"
+    ? "admin/dashboard.html"
+    : "profile.html";
+});
+</script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

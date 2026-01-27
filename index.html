@@ -1,59 +1,78 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <title>Civic Issues Reporter</title>
-    <link rel="stylesheet" href="css/style.css">
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Civic Bridge</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+</head>
+<body>
 
-  </head>
-  <body>
-  <header class="site-header">
-    <div class="header-inner">
-      <h1 class="site-title">
-        <a href="index.html">Civic Bridge</a>
-      </h1>
+<header class="site-header">
+  <div class="header-inner">
+    <h1 class="site-title"><a href="index.html">Civic Bridge</a></h1>
+    <nav class="site-nav" id="siteNav"></nav>
+  </div>
+</header>
 
-      <nav class="site-nav">
-        <a href="index.html">Home</a>
-        <a href="issues.html">Issues</a>
-        <a href="report.html">Report</a>
-      </nav>
+<main>
+
+  <section class="hero">
+    <h2>Report problems. Improve your city.</h2>
+    <p>
+      Track progress and support important problems in your area.
+    </p>
+
+    <div class="hero-actions">
+      <a href="report.html" class="action-link">Report an Issue →</a>
+      <a href="issues.html" class="action-link">View Public Issues →</a>
     </div>
-  </header>
 
 
-    <main>
+  </section>
 
-      <section class="hero">
-        <h2>Report problems. Improve your city.</h2>
-        <p>Post issues like potholes, broken streetlights, and garbage with a photo.</p>
-        <a href="report.html">Report an Issue</a>
-        <a href="issues.html">Pulic Issues Feed Page</a>
+  <section class="examples">
+    <h3>Common Issues</h3>
+
+    <ul class="issue-list">
+      <li>Potholes</li>
+      <li>Streetlights</li>
+      <li>Garbage</li>
+      <li>Water leaks</li>
+    </ul>
+
+    <p class="hint-text">
+      Issues are reviewed by local authorities and updated as they progress.
+    </p>
+  </section>
 
 
-      </section>
+    <!-- STEP 5: credibility stats -->
+  <section class="stats">
+    <div>
+      <strong>128</strong>
+      <span>Issues reported</span>
+    </div>
+    <div>
+      <strong>74</strong>
+      <span>Resolved</span>
+    </div>
+    <div>
+      <strong>12</strong>
+      <span>Areas covered</span>
+    </div>
+  </section>
 
-      <section class="how-it-works">
-        <h2>Features</h2>
-        <ol>
-          <li>Take a photo of the issue</li>
-          <li>Upload it with location</li>
-          <li>Authorities review and act</li>
-        </ol>
-      </section>
+</main>
 
-      <section class="examples">
-        <h2>Common Issues</h2>
-        <p>Potholes · Streetlights · Garbage · Water leaks</p>
-      </section>
+<footer>
+  <p>© 2026 Civic Bridge</p>
+</footer>
 
-    </main>
-
-    <footer>
-      <p>© 2026 Civic Bridge</p>
-    </footer>
-  
-  </body>
+<script src="js/auth.js"></script>
+</body>
 </html>

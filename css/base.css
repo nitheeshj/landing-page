@@ -1,0 +1,129 @@
+/* =========================
+  DESIGN TOKENS / VARIABLES
+   ========================= */
+
+:root {
+  /* Brand colors */
+  --primary: #1f4fd8;        /* civic blue */
+  --primary-dark: #173ca3;
+  --accent: #2fa4a9;         /* teal */
+
+  /* Backgrounds */
+  --bg-light: #f4f7fb;
+  --bg-soft: #eef2f7;
+  --white: #ffffff;
+
+  /* Text */
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+
+  /* Borders */
+  --border-light: #d1d5db;
+
+  /* Status colors */
+  --status-open: #dc2626;
+  --status-progress: #d97706;
+  --status-resolved: #16a34a;
+}
+
+/* =========================
+  RESET / NORMALIZATION
+   ========================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  height: 100%;
+}
+
+
+/* =========================
+  BASE TYPOGRAPHY
+   ========================= */
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-main);
+  background: var(--bg-soft);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Paragraphs */
+p {
+  margin: 0;
+}
+
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =========================
+  FORM BASE
+   ========================= */
+
+input,
+textarea,
+select,
+button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* =========================
+  ACCESSIBILITY HELPERS
+   ========================= */
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* =========================
+  UTILITY CLASSES (MINIMAL)
+   ========================= */
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.hidden {
+  display: none;
+}
+
+.hint-text {
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Issue Details | Civic Bridge</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <h1 class="site-title"><a href="index.html">Civic Bridge</a></h1>
+  </div>
+</header>
+
+<main id="issueDetail"></main>
+
+<footer>
+  <p>© 2026 Civic Bridge</p>
+</footer>
+
+<script>
+const issues = [
+  {
+    id: 1,
+    title: "Deep pothole blocking left lane",
+    description: "Large pothole near bus stop causing traffic congestion.",
+    location: "Chennai",
+    status: "open",
+    comments: [
+      "This caused a bike accident yesterday.",
+      "Needs urgent fixing."
+    ],
+    image: "images/pothole.jpeg"
+  },
+  {
+    id: 2,
+    title: "Streetlight not working near school",
+    description: "Complete darkness at night near school junction.",
+    location: "Coimbatore",
+    status: "progress",
+    comments: [
+      "Children walk here daily.",
+      "Dangerous after 7pm."
+    ],
+    image: "images/street-light.jpg"
+  }
+];
+
+const params = new URLSearchParams(window.location.search);
+const issueId = Number(params.get("id"));
+const issue = issues.find(i => i.id === issueId);
+
+const container = document.getElementById("issueDetail");
+
+if (!issue) {
+  container.innerHTML = "<p>Issue not found.</p>";
+} else {
+  container.innerHTML = `
+    <article class="issue-card">
+      <img src="${issue.image}">
+      <div class="issue-content">
+        <h2>${issue.title}</h2>
+        <p>${issue.description}</p>
+        <p>📍 ${issue.location}</p>
+        <p class="status ${issue.status}">${issue.status}</p>
+
+        <h3>Comments</h3>
+        <ul>
+          ${issue.comments.map(c => `<li>${c}</li>`).join("")}
+        </ul>
+      </div>
+    </article>
+  `;
+}
+</script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>
